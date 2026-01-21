@@ -1,0 +1,39 @@
+# =========================
+# Forecast Lab - requirements.txt
+# =========================
+
+######## Core (app runs with these)
+streamlit>=1.36.0
+pandas>=2.2.2
+numpy>=1.26.4
+scipy>=1.11.4
+scikit-learn>=1.5.0
+statsmodels>=0.14.2
+plotly>=5.22.0
+seaborn>=0.13.2
+matplotlib>=3.8.4
+
+# For PDF export (optional inside app)
+reportlab>=4.2.0
+
+######## Optional ML challengers (install if you’ll use them)
+# Prophet (univariate challenger). Requires a C++ toolchain for cmdstan.
+# If installation is painful, you can skip these two lines and the app will still run.
+prophet>=1.1.5
+cmdstanpy>=1.2.0
+
+# Gradient boosting challengers (optional)
+lightgbm>=4.3.0
+xgboost>=2.0.3
+
+######## Optional “power EDA” add-ons
+# Pandas Profiling (now ydata-profiling). If you hit Jinja errors, use the compatibility pins below.
+ydata-profiling>=4.6.0
+sweetviz>=2.3.1
+
+# D-Tale (grid UI). Many envs need Flask<3 for compatibility.
+dtale>=3.12.0
+Flask<3
+
+# Compatibility pins (only if you see Jinja template errors with ydata-profiling):
+# jinja2<3.1
